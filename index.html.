@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050505">
+  <title>W.S Developer | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="background-grid"></div>
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
+
+  <header class="navbar">
+    <a href="#" class="logo">W.S<span>DEV</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <nav id="navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="nav-button">LET'S TALK ↗</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+
+        <div class="status">
+          <span class="status-dot"></span>
+          AVAILABLE FOR PROJECTS
+        </div>
+
+        <p class="eyebrow">WELCOME TO MY DIGITAL WORLD</p>
+
+        <h1>
+          DESIGNING<br>
+          THE <span class="outline">FUTURE</span><span class="accent">.</span>
+        </h1>
+
+        <p class="hero-description">
+          I'm W.S Developer. I create modern digital experiences,
+          futuristic websites and innovative solutions through code.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="primary-button">EXPLORE MY WORK ↗</a>
+          <a href="#about" class="secondary-button">DISCOVER MORE</a>
+        </div>
+
+        <div class="hero-footer">
+          <span>WEB DEVELOPER</span>
+          <span>CREATIVE THINKER</span>
+          <span>DIGITAL BUILDER</span>
+        </div>
+
+      </div>
+
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="core">
+          <span>W.S</span>
+          <small>DEVELOPER</small>
+        </div>
+
+        <div class="floating-card card-top">HTML / CSS / JS</div>
+        <div class="floating-card card-bottom">CREATING DIGITAL FUTURES</div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-label">01 / ABOUT ME</div>
+
+      <div class="section-content">
+        <h2>TURNING IDEAS<br>INTO <span>DIGITAL REALITY.</span></h2>
+
+        <p>
+          W.S Developer is a creative development identity focused on
+          building modern websites and digital experiences.
+          My goal is to combine creativity, technology and functionality
+          to create something different.
+        </p>
+
+        <div class="stats">
+          <div>
+            <strong>01</strong>
+            <small>CREATIVE MINDSET</small>
+          </div>
+
+          <div>
+            <strong>∞</strong>
+            <small>IDEAS TO BUILD</small>
+          </div>
+
+          <div>
+            <strong>24/7</strong>
+            <small>INNOVATION</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section-label">02 / MY SKILLS</div>
+
+      <div class="section-content">
+        <h2>TECHNOLOGY<br>MEETS <span>CREATIVITY.</span></h2>
+
+        <div class="skill-grid">
+          <div class="skill-card">
+            <span>01</span>
+            <h3>HTML5</h3>
+            <p>Building structured web experiences.</p>
+          </div>
+
+          <div class="skill-card">
+            <span>02</span>
+            <h3>CSS3</h3>
+            <p>Designing modern interfaces and layouts.</p>
+          </div>
+
+          <div class="skill-card">
+            <span>03</span>
+            <h3>JAVASCRIPT</h3>
+            <p>Creating interactive digital experiences.</p>
+          </div>
+
+          <div class="skill-card">
+            <span>04</span>
+            <h3>UI DESIGN</h3>
+            <p>Creating clean and futuristic interfaces.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-label">03 / SELECTED WORK</div>
+
+      <div class="section-content">
+        <h2>PROJECTS THAT<br>MAKE AN <span>IMPACT.</span></h2>
+
+        <div class="project-grid">
+
+          <article class="project-card">
+            <div class="project-image project-one">
+              <span>01</span>
+              <b>WEB</b>
+            </div>
+            <h3>PROJECT ONE</h3>
+            <p>Modern website concept</p>
+            <span class="project-status">COMING SOON</span>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image project-two">
+              <span>02</span>
+              <b>APP</b>
+            </div>
+            <h3>PROJECT TWO</h3>
+            <p>Digital application concept</p>
+            <span class="project-status">COMING SOON</span>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image project-three">
+              <span>03</span>
+              <b>UI</b>
+            </div>
+            <h3>PROJECT THREE</h3>
+            <p>Creative interface concept</p>
+            <span class="project-status">COMING SOON</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-label">04 / CONTACT</div>
+
+      <h2>HAVE AN IDEA?<br><span>LET'S BUILD IT.</span></h2>
+
+      <p>Every great project starts with an idea.</p>
+
+      <a href="mailto:your-email@example.com" class="primary-button">
+        CONTACT ME ↗
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#" class="logo">W.S<span>DEV</span></a>
+
+    <p>© <span id="year"></span> W.S DEVELOPER. ALL RIGHTS RESERVED.</p>
+
+    <a href="#home" class="back-top">BACK TO TOP ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
